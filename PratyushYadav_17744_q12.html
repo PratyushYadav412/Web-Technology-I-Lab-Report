@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Menu Layout Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            padding: 40px 20px;
+        }
+
+        /* Base styles shared by both menus */
+        .navbar-base {
+            background-color: #0d3663;
+            color: white;
+        }
+
+        .logo-text {
+            font-weight: bold;
+            color: white;
+            font-size: 18px;
+        }
+
+        .links-list {
+            list-style: none;
+        }
+
+        .links-list a {
+            color: #b0c4de;
+            text-decoration: none;
+        }
+
+        .links-list a:hover {
+            color: white;
+        }
+
+        /* ========================================== */
+        /* 1. DESKTOP VIEW (HORIZONTAL)               */
+        /* ========================================== */
+        .desktop-view {
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .desktop-view .links-list {
+            display: flex;
+            gap: 20px;
+        }
+
+        /* ========================================== */
+        /* 2. MOBILE VIEW (VERTICAL)                  */
+        /* ========================================== */
+        .mobile-container {
+            max-width: 340px; /* Forces it into a phone width on your big monitor */
+            margin: 0 auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .mobile-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+        }
+
+        .menu-toggle-btn {
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            padding: 3px 8px;
+            font-size: 12px;
+            border-radius: 3px;
+        }
+
+        .mobile-view .links-list {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .mobile-view .links-list li {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .mobile-view .links-list a {
+            display: block;
+            padding: 12px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar-base desktop-view">
+        <div class="logo-text">Mystery Code</div>
+        <ul class="links-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <div class="mobile-container">
+        <nav class="navbar-base mobile-view">
+            <div class="mobile-header">
+                <div class="logo-text">Mystery Code</div>
+                <div class="menu-toggle-btn">Menu</div>
+            </div>
+            <ul class="links-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
+
+</body>
+</html>
